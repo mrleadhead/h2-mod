@@ -591,6 +591,21 @@
         window.onload = function () {
             showMenu("play");
         };
+document.addEventListener("keydown", function (event) {
+        if (event.key === "p" || event.key === "P") {
+                window.external.selectMode(1);
+                    }
+
+                        if (event.key === "a" || event.key === "A") {
+                                showMenu("about");
+                                    }
+
+                                        if (event.key === "s" || event.key === "S") {
+                                                showMenu("settings");
+                                                    }
+                                                    });
+})
+        
     </script>
 </body>
 
